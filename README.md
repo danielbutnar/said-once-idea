@@ -12,20 +12,22 @@ Stroke, Parkinson's, ALS and cerebral palsy can leave someone knowing exactly wh
 Distinct sits in the middle of the call:
 
 1. You dial it from any phone, including a landline, and tell it who to call.
-2. You speak. It works out the two most likely sentences from your speech, your own phrasebook and what the other person just said.
-3. It reads those two sentences to you privately. You press 1 or 2, or press 3 to try again.
-4. Only the sentence you chose is spoken to the other person, in a clear voice.
+2. You speak. It works out what you most likely said from your speech, your own phrasebook and what the other person just said.
+3. It reads one sentence to you privately. Press 1 for yes or 2 for no. If you press 2, you hear the next suggestion. If none fits, you say it again.
+4. Only the sentence you said yes to is spoken to the other person, in a clear voice.
 5. You hear the other person directly, in their own voice.
-6. Your choice is remembered, so the right sentence should be among the first two more often the more you use it.
+6. Your choice is remembered, so the right sentence should come up sooner the more you use it.
 
 People can also ring your Distinct number and reach you through the same line.
 
-**The rule that never bends:** it never speaks for you without a key press, for every sentence, however well it knows you. The other person may hear a few fixed lines, such as "one moment", spoken as the line itself.
+**The rule that never bends:** it never speaks for you unless you press 1 for yes, for every sentence, however well it knows you. The other person may hear a few fixed lines, such as "one moment", spoken as the line itself.
 
 ## A call
 
 > **You:** *(unclear)* "...fill... am... pine..."
-> **Distinct, only to you:** "One: I need a refill of amlodipine. Two: I need to feel fine."
+> **Distinct, only to you:** "I need to feel fine. Press 1 for yes, 2 for no."
+> **You:** *press 2*
+> **Distinct, only to you:** "I need a refill of amlodipine."
 > **You:** *press 1*
 > **Distinct, to the pharmacy:** "I need a refill of amlodipine."
 > **Pharmacy:** "Sure, what's your date of birth?"
@@ -59,7 +61,7 @@ Track 1, The Voice AI Agent: "an AI agent or automated phone hotline that does r
 | The person being called | A computer voice | A real person on a second phone line |
 | Phone number | Phone audio tested, "not yet connected to a number" | Live, for outgoing and incoming calls |
 | How the caller chooses | On a screen | By ear and keypad |
-| Learning from past choices | None found in its code | The right sentence offered first time more often |
+| Learning from past choices | None found in its code | The right sentence comes up sooner |
 
 **Learning someone's speech is not new in general.** Voiceitt asks for [at least 50 recorded phrases](https://www.thebabelgroup.com/clinicians-guide/) before you can start. Google's Project Relate asked for 500 and [no longer takes new sign-ups](https://sites.research.google/relate/help/). The claim to make is narrower: no recording session, any ordinary phone, and it learns from the calls themselves.
 
@@ -71,9 +73,9 @@ It can compete for it, but only if it passes these tests. The first two should c
 
 | Test | Pass | If it fails |
 |---|---|---|
-| Is the right sentence one of the two offered? | At least 8 times in 10, on recordings of unclear speech | Narrow it to set tasks such as pharmacy and doctor calls, then test again |
+| Is the right sentence one of the first two suggestions? | At least 8 times in 10, on recordings of unclear speech | Narrow it to set tasks such as pharmacy and doctor calls, then test again |
 | Do two joined calls keep the private parts private? | On two real phones, the other person hears neither the prompts nor your own unclear speech | Put the other person on hold while the caller chooses |
-| Does it learn? | The right sentence is in the first two offered clearly more often on the tenth call than the first | Drop the claim, and with it the main difference |
+| Does it learn? | The right sentence is one of the first two suggestions clearly more often on the tenth call than the first | Drop the claim, and with it the main difference |
 | Will a person with unclear speech use it and be filmed? | One person, with consent | The pitch loses its strongest evidence. Reconsider the idea |
 
 The pass marks are our own targets, not published standards.
@@ -81,8 +83,8 @@ The pass marks are our own targets, not published standards.
 ## Risks, hardest first
 
 1. **No real user yet.** The idea needs at least one person with dysarthria to try it and agree to be recorded. Without that, the impact claim is only a claim.
-2. **Slow turns.** Listening, choosing and speaking may feel too long. The other person needs to hear a short "one moment" while the caller chooses.
-3. **Wrong options.** With severe dysarthria, neither suggestion may be right. "Try again" and spelling by keypad have to work well.
+2. **Slow turns.** Listening, choosing and speaking may feel too long, and every "no" adds another suggestion to hear. The other person needs to hear a short "one moment" while the caller chooses.
+3. **Wrong suggestions.** With severe dysarthria, none may be right. Saying it again and spelling by keypad have to work well.
 4. **Judges can't easily test it.** Most of them will speak clearly. The line needs sample callers, recorded with consent, and a practice pharmacy that answers.
 5. **Untested Twilio wiring.** The design is two separate phone calls, each with its own Twilio Media Stream, joined by a server that decides what each person hears. Twilio's documentation supports the parts, but nobody has tried it on a real call yet.
 6. **Test data.** The TORGO recordings are free for academic, non-profit use only, so they may not suit a contest with cash prizes.
