@@ -47,7 +47,7 @@ Track 1, The Voice AI Agent: "an AI agent or automated phone hotline that does r
 |---|---|
 | Technological implementation | Two live call legs, private prompts to one side, keypad input, interruption handling |
 | Design | One simple choice at a time, no app and no screen |
-| Potential impact | A specific group of people, and a task they are shut out of today |
+| Potential impact | A specific group of people, and a task that often goes wrong for them |
 | Innovation | The agent speaks for a person, with their approval, instead of answering for a business |
 | Presentation | The same call twice, without the line and then with it |
 

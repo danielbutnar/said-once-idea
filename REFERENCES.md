@@ -22,7 +22,7 @@ No licence file was found at the usual location in Second Voice's repo, so treat
 
 | Product | What it does | Limit that matters here |
 |---|---|---|
-| [Whispp](https://techguide.parkinsons.org.uk/catalogue/Whispp) | Clears up whispered or impaired voices on calls | An app. Shows an unfamiliar number, can't take ordinary incoming calls, and was listed as unavailable to download |
+| [Whispp](https://techguide.parkinsons.org.uk/catalogue/Whispp/review) | Clears up whispered or impaired voices on calls | An app, free to download, with paid plans for calls. Shows an unfamiliar number and can't take ordinary incoming calls |
 | [Project Relate](https://sites.research.google/relate/) | Google's app for non-standard speech | Android only, 500 recorded phrases, [closed to new sign-ups](https://sites.research.google/relate/help/) |
 | [Voiceitt](https://www.voiceitt.com/) | Speech recognition for non-standard speech | [At least 50 recorded phrases](https://www.thebabelgroup.com/clinicians-guide/) first, by subscription. The guide we read doesn't mention phone calls |
 
