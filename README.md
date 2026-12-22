@@ -1,15 +1,15 @@
-# Said Once
+# Distinct
 
 **A phone line that helps people with unclear speech be understood the first time.**
 
-This repo holds an idea and the research behind it. It has no code, and it is not a hackathon submission.
+This repo holds an idea and the research behind it. Distinct was first called Said Once, which is why the repo has that name. It has no code, and it is not a hackathon submission.
 The reference projects and the evidence are in [REFERENCES.md](REFERENCES.md).
 
 ## The idea
 
 Stroke, Parkinson's, ALS and cerebral palsy can leave someone knowing exactly what they want to say while strangers can't make it out. This is called dysarthria. A phone call is a hard place to have it, because nobody can see your face or your hands.
 
-Said Once sits in the middle of the call:
+Distinct sits in the middle of the call:
 
 1. You dial it from any phone, including a landline, and tell it who to call.
 2. You speak. It works out the two most likely sentences from your speech, your own phrasebook and what the other person just said.
@@ -18,16 +18,16 @@ Said Once sits in the middle of the call:
 5. You hear the other person directly, in their own voice.
 6. Your choice is remembered, so the right sentence should be among the first two more often the more you use it.
 
-People can also ring your Said Once number and reach you through the same line.
+People can also ring your Distinct number and reach you through the same line.
 
 **The rule that never bends:** it never speaks for you without a key press, for every sentence, however well it knows you. The other person may hear a few fixed lines, such as "one moment", spoken as the line itself.
 
 ## A call
 
 > **You:** *(unclear)* "...fill... am... pine..."
-> **Said Once, only to you:** "One: I need a refill of amlodipine. Two: I need to feel fine."
+> **Distinct, only to you:** "One: I need a refill of amlodipine. Two: I need to feel fine."
 > **You:** *press 1*
-> **Said Once, to the pharmacy:** "I need a refill of amlodipine."
+> **Distinct, to the pharmacy:** "I need a refill of amlodipine."
 > **Pharmacy:** "Sure, what's your date of birth?"
 
 ## Why this idea
@@ -53,7 +53,7 @@ Track 1, The Voice AI Agent: "an AI agent or automated phone hotline that does r
 
 **[One Moment](https://github.com/usv240/one-moment) is the closest project.** It was built for the AssemblyAI Voice Agent Hackathon in September 2026, and it also asks before it speaks. We read its code and its own list of limits:
 
-| | One Moment | Said Once would need |
+| | One Moment | Distinct would need |
 |---|---|---|
 | Who it is for | People with aphasia, who pause to find a word. It points people with unclear speech to other apps | People whose speech is unclear |
 | The person being called | A computer voice | A real person on a second phone line |
